@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "angelporcelainfly:block/heavenly_keyhole"
+  }
+}

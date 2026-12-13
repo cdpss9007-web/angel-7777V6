@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=bottom": {
+      "model": "angelporcelainfly:block/heavenly_stair_cloud_bottom"
+    },
+    "half=top": {
+      "model": "angelporcelainfly:block/heavenly_stair_cloud_top"
+    }
+  }
+}

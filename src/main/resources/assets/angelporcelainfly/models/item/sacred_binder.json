@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "angelporcelainfly:item/sacred_binder"
+  }
+}

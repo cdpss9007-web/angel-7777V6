@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GQG",
+    "QSQ",
+    "GQG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "S": {
+      "item": "angelporcelainfly:sacred_light_cloud"
+    }
+  },
+  "result": {
+    "id": "angelporcelainfly:heavenly_keyhole",
+    "count": 1
+  }
+}

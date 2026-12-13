@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "angelporcelainfly:block/heavenly_keyhole"
+    },
+    "facing=east": {
+      "model": "angelporcelainfly:block/heavenly_keyhole",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "angelporcelainfly:block/heavenly_keyhole",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "angelporcelainfly:block/heavenly_keyhole",
+      "y": 270
+    }
+  }
+}

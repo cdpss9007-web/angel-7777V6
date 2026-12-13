@@ -1,0 +1,282 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "cloud": "angelporcelainfly:block/sacred_light_cloud",
+    "particle": "angelporcelainfly:block/sacred_light_cloud"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        4,
+        2
+      ],
+      "to": [
+        14,
+        11,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            5,
+            14,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "east": {
+          "uv": [
+            2,
+            5,
+            14,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "south": {
+          "uv": [
+            2,
+            5,
+            14,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "west": {
+          "uv": [
+            2,
+            5,
+            14,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#cloud"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#cloud"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5,
+        4
+      ],
+      "to": [
+        15,
+        10,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            6,
+            15,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "east": {
+          "uv": [
+            4,
+            6,
+            12,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "south": {
+          "uv": [
+            1,
+            6,
+            15,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "west": {
+          "uv": [
+            4,
+            6,
+            12,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "up": {
+          "uv": [
+            1,
+            4,
+            15,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "down": {
+          "uv": [
+            1,
+            4,
+            15,
+            12
+          ],
+          "texture": "#cloud"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        5,
+        1
+      ],
+      "to": [
+        12,
+        10,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            6,
+            12,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "east": {
+          "uv": [
+            1,
+            6,
+            15,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "south": {
+          "uv": [
+            4,
+            6,
+            12,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "west": {
+          "uv": [
+            1,
+            6,
+            15,
+            11
+          ],
+          "texture": "#cloud"
+        },
+        "up": {
+          "uv": [
+            4,
+            1,
+            12,
+            15
+          ],
+          "texture": "#cloud"
+        },
+        "down": {
+          "uv": [
+            4,
+            1,
+            12,
+            15
+          ],
+          "texture": "#cloud"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        10,
+        4
+      ],
+      "to": [
+        12,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            3,
+            12,
+            6
+          ],
+          "texture": "#cloud"
+        },
+        "east": {
+          "uv": [
+            4,
+            3,
+            12,
+            6
+          ],
+          "texture": "#cloud"
+        },
+        "south": {
+          "uv": [
+            4,
+            3,
+            12,
+            6
+          ],
+          "texture": "#cloud"
+        },
+        "west": {
+          "uv": [
+            4,
+            3,
+            12,
+            6
+          ],
+          "texture": "#cloud"
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#cloud"
+        },
+        "down": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#cloud"
+        }
+      }
+    }
+  ]
+}

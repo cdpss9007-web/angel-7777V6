@@ -1,0 +1,11 @@
+{
+  "type": "angelporcelainfly:heaven",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "angelporcelainfly:heaven_sanctuary",
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}
